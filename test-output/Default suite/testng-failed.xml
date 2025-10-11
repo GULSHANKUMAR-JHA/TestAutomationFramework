@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.school.testecases.LoginTest">
+      <class name="com.school.testecases.ExamSubjectSetupTest">
         <methods>
           <include name="loadconfig"/>
-          <include name="ValidLoginTest"/>
-          <include name="tearDown"/>
+          <include name="loginAndNavigate"/>
+          <include name="testAddExamSubjectSetup"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- com.school.testecases.LoginTest -->
+      </class> <!-- com.school.testecases.ExamSubjectSetupTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

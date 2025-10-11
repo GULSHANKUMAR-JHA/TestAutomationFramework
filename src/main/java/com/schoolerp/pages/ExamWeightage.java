@@ -74,4 +74,14 @@ public class ExamWeightage {
 			return false;
 		}
 	}
+	public String getErrorMessage() {
+	    try {
+	        WebElement errorMsg = wait.until(ExpectedConditions.visibilityOfElementLocated(
+	                By.xpath("//div[contains(text(),'Exam weightage details already exist for Term: TER')]")));
+	        return errorMsg.getText();
+	    } catch (Exception e) {
+	        return null;  // means no error found
+	    }
+	}
+
 }

@@ -41,10 +41,10 @@ public class BaseTest {
 	    js.executeScript("document.body.style.zoom='80%'");
 	}
 
-	@AfterClass
-	public void tearDown() {
-		if (driver != null) {
-			driver.quit();
-		}
-	}
+//	@AfterClass
+//	public void tearDown() {
+//		if (driver != null) {
+//			driver.quit();
+//		}
+//	}
 }

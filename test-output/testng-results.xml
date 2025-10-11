@@ -2,60 +2,34 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-07-31T20:03:50 IST" name="Suite" finished-at="2025-07-31T20:04:12 IST" duration-ms="22104">
+  <suite started-at="2025-09-10T08:00:06 IST" name="Default suite" finished-at="2025-09-10T08:00:27 IST" duration-ms="21698">
     <groups>
+      <group name="exam">
+        <method signature="ExamSubjectSetupTest.testAddExamSubjectSetup()[pri:1, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" name="testAddExamSubjectSetup" class="com.school.testecases.ExamSubjectSetupTest"/>
+      </group> <!-- exam -->
+      <group name="smoke">
+        <method signature="ExamSubjectSetupTest.testAddExamSubjectSetup()[pri:1, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" name="testAddExamSubjectSetup" class="com.school.testecases.ExamSubjectSetupTest"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2025-07-31T20:03:50 IST" name="Login Test" finished-at="2025-07-31T20:04:12 IST" duration-ms="22104">
-      <class name="com.school.testecases.ExamDetailsTest">
-        <test-method is-config="true" signature="loadconfig()[pri:0, instance:com.school.testecases.ExamDetailsTest@32193bea]" started-at="2025-07-31T20:03:50 IST" name="loadconfig" finished-at="2025-07-31T20:03:50 IST" duration-ms="18" status="PASS">
+    <test started-at="2025-09-10T08:00:06 IST" name="Default test" finished-at="2025-09-10T08:00:27 IST" duration-ms="21698">
+      <class name="com.school.testecases.ExamSubjectSetupTest">
+        <test-method is-config="true" signature="loadconfig()[pri:0, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" started-at="2025-09-10T08:00:06 IST" name="loadconfig" finished-at="2025-09-10T08:00:06 IST" duration-ms="21" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loadconfig -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.school.testecases.ExamDetailsTest@32193bea]" started-at="2025-07-31T20:03:50 IST" name="setup" finished-at="2025-07-31T20:04:03 IST" duration-ms="12842" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" started-at="2025-09-10T08:00:06 IST" name="setup" finished-at="2025-09-10T08:00:19 IST" duration-ms="12892" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createExamDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.school.testecases.ExamDetailsTest@32193bea]" started-at="2025-07-31T20:04:04 IST" name="createExamDetails" data-provider="stadata" finished-at="2025-07-31T20:04:12 IST" duration-ms="7745" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[PERIODIC TEST]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[PT-1]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Mid-Term Exam]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[SIXTH CLASS]]>
-              </value>
-            </param>
-            <param index="4">
-              <value>
-                <![CDATA[08/01/2025]]>
-              </value>
-            </param>
-            <param index="5">
-              <value>
-                <![CDATA[08/09/2025]]>
-              </value>
-            </param>
-          </params>
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" started-at="2025-09-10T08:00:19 IST" name="loginAndNavigate" finished-at="2025-09-10T08:00:22 IST" duration-ms="3318" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createExamDetails -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.school.testecases.ExamDetailsTest@32193bea]" started-at="2025-07-31T20:04:12 IST" name="tearDown" finished-at="2025-07-31T20:04:12 IST" duration-ms="472" status="PASS">
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testAddExamSubjectSetup()[pri:1, instance:com.school.testecases.ExamSubjectSetupTest@10b9db7b]" started-at="2025-09-10T08:00:22 IST" name="testAddExamSubjectSetup" description="verify adding the exam setup with multiple subjects" finished-at="2025-09-10T08:00:27 IST" duration-ms="5438" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.school.testecases.ExamDetailsTest -->
-    </test> <!-- Login Test -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- testAddExamSubjectSetup -->
+      </class> <!-- com.school.testecases.ExamSubjectSetupTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

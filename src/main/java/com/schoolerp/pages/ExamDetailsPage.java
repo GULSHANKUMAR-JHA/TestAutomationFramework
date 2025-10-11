@@ -30,9 +30,13 @@ public class ExamDetailsPage {
 				ExpectedConditions.visibilityOfElementLocated(By.xpath(ConfigReader.getLocator("exam.cbse.xpath"))));
 		cbseModule.click();
 
-		WebElement setting = wait.until(
-				ExpectedConditions.visibilityOfElementLocated(By.xpath(ConfigReader.getLocator("exam.setting.xpath"))));
-		setting.click();
+		WebElement management = wait
+				.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//a[@data-id='cbse-management']")));
+		management.click();
+		
+//		WebElement setting = wait.until(
+//				ExpectedConditions.visibilityOfElementLocated(By.xpath(ConfigReader.getLocator("exam.setting.xpath"))));
+//		setting.click();
 	}
 
 	public void ExamSetUp() {
@@ -123,11 +127,12 @@ public class ExamDetailsPage {
 			return false;
 		}
 	}
+
 	// check for Error Message or any Server Error
 	public boolean isErrorDisplayed() {
 		try {
-			WebElement errorMsg = wait.until(ExpectedConditions.visibilityOfElementLocated(
-				By.xpath("//*[@id=\"ncd91u4\"]")));
+			WebElement errorMsg = wait
+					.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//*[@id=\"ncd91u4\"]")));
 			return errorMsg.isDisplayed();
 		} catch (Exception e) {
 			return false;
@@ -135,13 +140,3 @@ public class ExamDetailsPage {
 	}
 
 }
-
-
-
-
-
-
-
-
-
-
